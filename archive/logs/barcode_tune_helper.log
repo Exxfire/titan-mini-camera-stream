@@ -1,0 +1,427 @@
+subscribing to UDP 50000 ... (q/ESC to quit, s to save)
+  f   1  focus  63.8  width 133  contrast  62  bright  21.4  hits 0  | MOVE CLOSER (barcode ~133 px, need 190)
+  f  55  focus  60.9  width 126  contrast  65  bright  23.2  hits 0  | MOVE CLOSER (barcode ~126 px, need 190)
+  f 111  focus  57.9  width 123  contrast  65  bright  21.8  hits 0  | KEEP FOCUSING (sharpness 96% of target)
+  f 163  focus  37.9  width 221  contrast  54  bright  22.1  hits 0  | KEEP FOCUSING (sharpness 63% of target)
+  f 220  focus  34.1  width 225  contrast  46  bright  20.8  hits 0  | KEEP FOCUSING (sharpness 57% of target)
+  f 275  focus  36.0  width 225  contrast  48  bright  21.0  hits 0  | KEEP FOCUSING (sharpness 60% of target)
+  f 330  focus  75.1  width 216  contrast  95  bright  76.9  hits 0  | SHARP + BIG ENOUGH, trying...
+  f 386  focus  71.0  width 131  contrast  96  bright  52.7  hits 0  | MOVE CLOSER (barcode ~131 px, need 190)
+  f 438  focus  93.3  width 167  contrast 164  bright  67.2  hits 0  | MOVE CLOSER (barcode ~167 px, need 190)
+  f 491  focus 112.6  width 124  contrast 105  bright  79.2  hits 0  | MOVE CLOSER (barcode ~124 px, need 190)
+  f 544  focus 132.4  width 101  contrast 122  bright 111.3  hits 0  | MOVE CLOSER (barcode ~101 px, need 190)
+  f 595  focus 117.2  width 137  contrast  97  bright  71.5  hits 0  | MOVE CLOSER (barcode ~137 px, need 190)
+  f 647  focus 136.5  width 102  contrast 145  bright  98.8  hits 0  | MOVE CLOSER (barcode ~102 px, need 190)
+  f 706  focus 107.8  width 130  contrast 109  bright  62.8  hits 0  | MOVE CLOSER (barcode ~130 px, need 190)
+  f 765  focus  91.3  width 178  contrast 129  bright  59.2  hits 0  | MOVE CLOSER (barcode ~178 px, need 190)
+  f 816  focus 110.4  width 132  contrast 109  bright  65.7  hits 0  | MOVE CLOSER (barcode ~132 px, need 190)
+  f 871  focus  40.0  width 261  contrast 128  bright  37.2  hits 0  | KEEP FOCUSING (sharpness 67% of target)
+  f 932  focus  45.7  width 244  contrast 172  bright  35.5  hits 0  | KEEP FOCUSING (sharpness 76% of target)
+  f 986  focus  64.9  width 232  contrast 131  bright  46.6  hits 0  | SHARP + BIG ENOUGH, trying...
+  f1037  focus  66.5  width 239  contrast 135  bright  50.8  hits 0  | SHARP + BIG ENOUGH, trying...
+  f1090  focus  66.8  width 241  contrast 135  bright  52.2  hits 0  | SHARP + BIG ENOUGH, trying...
+  f1144  focus 118.5  width 115  contrast 124  bright  57.7  hits 0  | MOVE CLOSER (barcode ~115 px, need 190)
+  f1199  focus  84.8  width 179  contrast 120  bright  56.5  hits 0  | MOVE CLOSER (barcode ~179 px, need 190)
+  f1251  focus  61.3  width 202  contrast 117  bright  69.4  hits 0  | SHARP + BIG ENOUGH, trying...
+  f1297  focus 130.8  width 124  contrast 115  bright  63.2  hits 0  | MOVE CLOSER (barcode ~124 px, need 190)
+  f1345  focus 128.9  width 123  contrast 116  bright  62.9  hits 0  | MOVE CLOSER (barcode ~123 px, need 190)
+  f1395  focus  90.1  width 181  contrast 126  bright  61.7  hits 0  | MOVE CLOSER (barcode ~181 px, need 190)
+  f1447  focus  74.9  width 188  contrast  99  bright  52.4  hits 0  | MOVE CLOSER (barcode ~188 px, need 190)
+  f1498  focus  78.9  width  85  contrast 207  bright  95.3  hits 0  | MOVE CLOSER (barcode ~85 px, need 190)
+  f1554  focus 157.1  width  99  contrast 134  bright  96.7  hits 0  | MOVE CLOSER (barcode ~99 px, need 190)
+  f1602  focus 126.0  width 128  contrast 103  bright  61.1  hits 0  | MOVE CLOSER (barcode ~128 px, need 190)
+  f1653  focus 130.2  width 108  contrast 139  bright  84.7  hits 0  | MOVE CLOSER (barcode ~108 px, need 190)
+  f1703  focus  94.6  width 208  contrast  99  bright  80.3  hits 0  | SHARP + BIG ENOUGH, trying...
+  f1754  focus  59.5  width 135  contrast  54  bright  23.5  hits 0  | KEEP FOCUSING (sharpness 99% of target)
+  f1802  focus  58.5  width 130  contrast  58  bright  23.4  hits 0  | KEEP FOCUSING (sharpness 98% of target)
+  f1839  focus  58.0  width 129  contrast  56  bright  23.5  hits 0  | KEEP FOCUSING (sharpness 97% of target)
+  f1872  focus  53.3  width 128  contrast  52  bright  21.0  hits 0  | KEEP FOCUSING (sharpness 89% of target)
+  f1914  focus  50.0  width 129  contrast  49  bright  20.1  hits 0  | KEEP FOCUSING (sharpness 83% of target)
+  f1975  focus  43.4  width 155  contrast  76  bright  25.2  hits 0  | KEEP FOCUSING (sharpness 72% of target)
+  f2039  focus  46.6  width 166  contrast  84  bright  26.1  hits 0  | KEEP FOCUSING (sharpness 78% of target)
+  f2099  focus  72.7  width 131  contrast  72  bright  33.8  hits 0  | MOVE CLOSER (barcode ~131 px, need 190)
+  f2157  focus  62.5  width 135  contrast  64  bright  36.6  hits 0  | MOVE CLOSER (barcode ~135 px, need 190)
+  f2211  focus  29.0  width 204  contrast  26  bright   4.5  hits 0  | KEEP FOCUSING (sharpness 48% of target)
+  f2264  focus  26.3  width 246  contrast  20  bright   4.6  hits 0  | KEEP FOCUSING (sharpness 44% of target)
+  f2314  focus  42.9  width 154  contrast  51  bright  27.9  hits 0  | KEEP FOCUSING (sharpness 72% of target)
+  f2369  focus  53.2  width 188  contrast  61  bright  41.8  hits 0  | KEEP FOCUSING (sharpness 89% of target)
+  *** DECODED: CODE128  (frame 2372) ***
+  f2418  focus  22.1  width 211  contrast  39  bright  40.9  hits 1  | KEEP FOCUSING (sharpness 37% of target)
+  f2463  focus  47.8  width 175  contrast  65  bright  38.2  hits 1  | KEEP FOCUSING (sharpness 80% of target)
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=1a0f4 k=6 g0=ffffffff g1=5dc g2=cd4 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=1 sig=6c43 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=1 sig=f83 k=3 g0=ec3 g1=ffffffff g2=a05 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=2a840 k=6 g0=32c g1=ffffffff g2=1b3 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=1 sig=13a5a k=0 g0=fe9 g1=b4c g2=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=1 sig=5c04 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=2247 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=1 sig=a675 k=0 g0=06e g1=ffffffff g2=105 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=2e811 k=0 g0=ffffffff g1=1bd g2=c84 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=18089 k=6 g0=000 g1=ffffffff g2=5fa buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=cd00 k=3 g0=d50 g1=80f g2=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=ab63 k=0 g0=45e g1=ffffffff g2=df9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=ad11 k=0 g0=9c5 g1=f19 g2=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=ad11 k=0 g0=9c5 g1=f19 g2=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=2f801 k=3 g0=ffffffff g1=ffffffff g2=632 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=19a3 k=0 g0=1e2 g1=f29 g2=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=1700e0 k=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=136ac k=0 g0=000 g1=ffffffff g2=000 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=12961 k=6 g0=acd g1=ffffffff g2=ece buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=1816a k=3 g0=ffffffff g1=e32 g2=d5b buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=4806 k=a buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=7e02 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=4a45 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=13d51 k=0 g0=0f6 g1=ffffffff g2=69d buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=22888 k=6 g0=1d8 g1=ffffffff g2=cf9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=1285 k=6 g0=e8d g1=ffffffff g2=35e buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=21412 k=6 g0=ffffffff g1=652 g2=8bb buf[0000]=
+WARN  f2512  focus  37.3  width 179  contrast  15  bright  18.6  hits 1  | KEEP FOCUSING (sharpness 62% of target)
+  f2572  focus  36.4  width 261  contrast  11  bright   6.5  hits 1  | KEEP FOCUSING (sharpness 61% of target)
+  f2621  focus  79.5  width 191  contrast  66  bright  51.4  hits 1  | IMPROVE CONTRAST (bar/space only 66 levels)
+  f2668  focus  30.1  width 273  contrast   8  bright  45.2  hits 1  | KEEP FOCUSING (sharpness 50% of target)
+  f2714  focus  79.3  width 196  contrast  65  bright  45.6  hits 1  | IMPROVE CONTRAST (bar/space only 65 levels)
+  f2769  focus  75.7  width 202  contrast  64  bright  29.0  hits 1  | IMPROVE CONTRAST (bar/space only 64 levels)
+  f2824  focus  78.0  width 206  contrast  67  bright  54.5  hits 1  | IMPROVE CONTRAST (bar/space only 67 levels)
+  f2867  focus  78.7  width 206  contrast  67  bright  53.7  hits 1  | IMPROVE CONTRAST (bar/space only 67 levels)
+  f2914  focus  40.4  width 254  contrast  70  bright  58.8  hits 1  | KEEP FOCUSING (sharpness 67% of target)
+  f2958  focus  67.2  width 163  contrast  68  bright  60.6  hits 1  | MOVE CLOSER (barcode ~163 px, need 190)
+  f3001  focus  63.2  width 156  contrast  68  bright  58.3  hits 1  | MOVE CLOSER (barcode ~156 px, need 190)
+  f3045  focus  40.3  width 280  contrast  82  bright  54.8  hits 1  | KEEP FOCUSING (sharpness 67% of target)
+  f3091  focus  43.3  width 229  contrast  65  bright  51.4  hits 1  | KEEP FOCUSING (sharpness 72% of target)
+  f3145  focus  38.7  width 176  contrast  47  bright  31.8  hits 1  | KEEP FOCUSING (sharpness 64% of target)
+  f3196  focus  54.4  width 150  contrast  59  bright  35.5  hits 1  | KEEP FOCUSING (sharpness 91% of target)
+  f3248  focus  55.9  width 122  contrast  58  bright  26.8  hits 1  | KEEP FOCUSING (sharpness 93% of target)
+  f3311  focus  29.2  width 193  contrast  63  bright  18.9  hits 1  | KEEP FOCUSING (sharpness 49% of target)
+  f3363  focus  54.0  width 167  contrast  60  bright  39.4  hits 1  | KEEP FOCUSING (sharpness 90% of target)
+  f3406  focus  72.9  width 174  contrast  63  bright  49.3  hits 1  | MOVE CLOSER (barcode ~174 px, need 190)
+  f3449  focus  74.8  width 188  contrast  66  bright  47.2  hits 1  | MOVE CLOSER (barcode ~188 px, need 190)
+  f3494  focus  80.6  width 198  contrast  67  bright  41.8  hits 1  | IMPROVE CONTRAST (bar/space only 67 levels)
+  f3539  focus  80.0  width 192  contrast  68  bright  44.4  hits 1  | IMPROVE CONTRAST (bar/space only 68 levels)
+  f3582  focus  76.9  width 183  contrast  64  bright  47.4  hits 1  | MOVE CLOSER (barcode ~183 px, need 190)
+  f3625  focus  76.5  width 184  contrast  65  bright  46.2  hits 1  | MOVE CLOSER (barcode ~184 px, need 190)
+  f3668  focus  77.1  width 183  contrast  67  bright  48.8  hits 1  | MOVE CLOSER (barcode ~183 px, need 190)
+  f3713  focus  29.1  width 248  contrast  85  bright  38.4  hits 1  | KEEP FOCUSING (sharpness 49% of target)
+  f3756  focus  71.2  width 161  contrast  69  bright  33.8  hits 1  | MOVE CLOSER (barcode ~161 px, need 190)
+  f3800  focus  53.5  width 169  contrast  47  bright  30.1  hits 1  | KEEP FOCUSING (sharpness 89% of target)
+  f3849  focus  35.9  width 107  contrast  10  bright  16.0  hits 1  | KEEP FOCUSING (sharpness 60% of target)
+  f3900  focus  77.3  width 179  contrast  62  bright  42.9  hits 1  | MOVE CLOSER (barcode ~179 px, need 190)
+  f3943  focus  80.0  width 174  contrast  61  bright  42.4  hits 1  | MOVE CLOSER (barcode ~174 px, need 190)
+  f3986  focus  79.7  width 167  contrast  61  bright  42.0  hits 1  | MOVE CLOSER (barcode ~167 px, need 190)
+  f4030  focus  36.5  width 195  contrast  59  bright  45.2  hits 1  | KEEP FOCUSING (sharpness 61% of target)
+  f4086  focus  39.9  width 172  contrast  53  bright  31.6  hits 1  | KEEP FOCUSING (sharpness 66% of target)
+  f4144  focus  27.7  width 242  contrast  22  bright   4.9  hits 1  | KEEP FOCUSING (sharpness 46% of target)
+  f4198  focus  53.4  width  27  contrast 183  bright  41.3  hits 1  | KEEP FOCUSING (sharpness 89% of target)
+  f4247  focus  47.5  width  98  contrast 231  bright  30.1  hits 1  | KEEP FOCUSING (sharpness 79% of target)
+  f4294  focus  21.8  width 219  contrast  48  bright  31.8  hits 1  | KEEP FOCUSING (sharpness 36% of target)
+  f4333  focus  16.9  width 229  contrast  43  bright  28.7  hits 1  | KEEP FOCUSING (sharpness 28% of target)
+  f4365  focus  23.0  width 246  contrast  64  bright  33.1  hits 1  | KEEP FOCUSING (sharpness 38% of target)
+  f4397  focus  27.2  width 169  contrast  48  bright  32.0  hits 1  | KEEP FOCUSING (sharpness 45% of target)
+ING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=128e k=6 g0=0e5 g1=ffffffff g2=000 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=2407 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=1 sig=30400 k=3 g0=ffffffff g1=ffd g2=44e buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=13960 k=6 g0=ffffffff g1=7ad g2=9f2 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=18452 k=6 g0=ffffffff g1=9a5 g2=e83 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=178118 k=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=1b80e1 k=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=1b80e1 k=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=46e3 k=3 g0=201 g1=ffffffff g2=b0f buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=ee90 k=3 g0=ffffffff g1=04f g2=a72 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=1 sig=3f449 k=0 g0=ffffffff g1=055 g2=e16 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=110d0 k=6 g0=ffffffff g1=b50 g2=260 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=120170 k=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=5928 k=0 g0=ffffffff g1=205 g2=973 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=21940 k=6 g0=000 g1=ffffffff g2=4be buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=236b k=0 g0=ffffffff g1=89a g2=661 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=1b8118 k=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=1366c k=0 g0=428 g1=ffffffff g2=37f buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=9d43 k=3 g0=1dc g1=ffffffff g2=ea7 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=1 sig=b92b k=0 g0=21d g1=ffffffff g2=973 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=1 sig=b92b k=0 g0=21d g1=ffffffff g2=973 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=1 sig=125b0 k=3 g0=588 g1=23a g2=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=1 sig=7e02 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=5a04 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=19a3 k=0 g0=1e2 g1=f29 g2=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=134ec k=0 g0=60b g1=338 g2=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=13323 k=0 g0=ffffffff g1=523 g2=bdc buf[0000]=
+WARNING: .\zbar\de  f4429  focus  20.2  width 232  contrast  39  bright  31.7  hits 1  | KEEP FOCUSING (sharpness 34% of target)
+  f4459  focus  20.2  width 248  contrast  60  bright  32.1  hits 1  | KEEP FOCUSING (sharpness 34% of target)
+  f4491  focus  26.0  width 236  contrast  63  bright  30.0  hits 1  | KEEP FOCUSING (sharpness 43% of target)
+  f4523  focus  27.0  width 244  contrast  70  bright  31.2  hits 1  | KEEP FOCUSING (sharpness 45% of target)
+  f4556  focus  25.8  width 256  contrast  69  bright  30.8  hits 1  | KEEP FOCUSING (sharpness 43% of target)
+  f4589  focus  24.0  width 230  contrast  69  bright  31.9  hits 1  | KEEP FOCUSING (sharpness 40% of target)
+  f4621  focus  25.7  width 246  contrast  67  bright  32.3  hits 1  | KEEP FOCUSING (sharpness 43% of target)
+  f4653  focus  28.7  width 149  contrast  44  bright  31.6  hits 1  | KEEP FOCUSING (sharpness 48% of target)
+  f4685  focus  25.2  width 243  contrast  68  bright  31.4  hits 1  | KEEP FOCUSING (sharpness 42% of target)
+  f4717  focus  25.0  width 247  contrast  68  bright  31.8  hits 1  | KEEP FOCUSING (sharpness 42% of target)
+  f4749  focus  29.3  width 232  contrast  67  bright  26.6  hits 1  | KEEP FOCUSING (sharpness 49% of target)
+  f4783  focus  26.2  width 270  contrast  69  bright  35.4  hits 1  | KEEP FOCUSING (sharpness 44% of target)
+  f4824  focus  26.4  width 257  contrast  63  bright  32.5  hits 1  | KEEP FOCUSING (sharpness 44% of target)
+  f4865  focus  15.4  width 294  contrast  54  bright  30.3  hits 1  | KEEP FOCUSING (sharpness 26% of target)
+  f4897  focus  23.0  width 301  contrast  71  bright  28.4  hits 1  | KEEP FOCUSING (sharpness 38% of target)
+  f4930  focus  19.0  width 281  contrast  57  bright  21.6  hits 1  | KEEP FOCUSING (sharpness 32% of target)
+  f4963  focus  19.4  width 279  contrast  58  bright  21.8  hits 1  | KEEP FOCUSING (sharpness 32% of target)
+  f4995  focus  19.6  width 259  contrast  56  bright  22.0  hits 1  | KEEP FOCUSING (sharpness 33% of target)
+  f5027  focus  19.3  width 280  contrast  57  bright  21.5  hits 1  | KEEP FOCUSING (sharpness 32% of target)
+  f5059  focus  19.0  width 278  contrast  57  bright  21.5  hits 1  | KEEP FOCUSING (sharpness 32% of target)
+  f5091  focus  19.1  width 270  contrast  58  bright  23.1  hits 1  | KEEP FOCUSING (sharpness 32% of target)
+  f5124  focus  18.7  width 275  contrast  58  bright  22.6  hits 1  | KEEP FOCUSING (sharpness 31% of target)
+  f5156  focus  18.4  width 272  contrast  58  bright  22.1  hits 1  | KEEP FOCUSING (sharpness 31% of target)
+  f5188  focus  18.5  width 273  contrast  57  bright  22.2  hits 1  | KEEP FOCUSING (sharpness 31% of target)
+  f5220  focus  17.6  width 272  contrast  56  bright  22.5  hits 1  | KEEP FOCUSING (sharpness 29% of target)
+  f5252  focus  21.5  width 271  contrast  68  bright  26.7  hits 1  | KEEP FOCUSING (sharpness 36% of target)
+  f5295  focus  38.2  width  86  contrast  58  bright  24.0  hits 1  | KEEP FOCUSING (sharpness 64% of target)
+  f5340  focus 180.4  width  18  contrast 212  bright  18.7  hits 1  | MOVE CLOSER (barcode ~18 px, need 190)
+  f5385  focus  62.4  width 174  contrast  73  bright  58.7  hits 1  | MOVE CLOSER (barcode ~174 px, need 190)
+  f5428  focus  58.0  width 175  contrast  74  bright  70.9  hits 1  | KEEP FOCUSING (sharpness 97% of target)
+  f5471  focus  16.5  width 264  contrast  56  bright  51.4  hits 1  | KEEP FOCUSING (sharpness 27% of target)
+  f5514  focus  55.9  width 149  contrast  68  bright  58.1  hits 1  | KEEP FOCUSING (sharpness 93% of target)
+  f5557  focus  75.1  width 202  contrast  92  bright  64.5  hits 1  | SHARP + BIG ENOUGH, trying...
+  f5601  focus  74.8  width 113  contrast  65  bright  53.6  hits 1  | MOVE CLOSER (barcode ~113 px, need 190)
+  f5665  focus  22.8  width 308  contrast  84  bright  67.3  hits 1  | KEEP FOCUSING (sharpness 38% of target)
+  f5723  focus  62.1  width 159  contrast  83  bright  70.3  hits 1  | MOVE CLOSER (barcode ~159 px, need 190)
+  f5780  focus  73.8  width 165  contrast  74  bright  67.6  hits 1  | MOVE CLOSER (barcode ~165 px, need 190)
+  f5830  focus  73.4  width 206  contrast  77  bright  64.5  hits 1  | IMPROVE CONTRAST (bar/space only 77 levels)
+  f5873  focus  70.6  width 207  contrast  77  bright  65.5  hits 1  | IMPROVE CONTRAST (bar/space only 77 levels)
+  f5916  focus  73.5  width 202  contrast  81  bright  63.0  hits 1  | IMPROVE CONTRAST (bar/space only 81 levels)
+  f5961  focus  71.1  width 227  contrast  76  bright  65.8  hits 1  | IMPROVE CONTRAST (bar/space only 76 levels)
+  f6011  focus  72.1  width 227  contrast  78  bright  66.0  hits 1  | IMPROVE CONTRAST (bar/space only 78 levels)
+  f6069  focus  81.9  width 206  contrast  90  bright  81.8  hits 1  | SHARP + BIG ENOUGH, trying...
+  f6129  focus  46.1  width 156  contrast  67  bright  59.0  hits 1  | KEEP FOCUSING (sharpness 77% of target)
+  f6191  focus  89.1  width 187  contrast  97  bright 111.9  hits 1  | MOVE CLOSER (barcode ~187 px, need 190)
+  f6235  focus  68.1  width 129  contrast  68  bright  93.7  hits 1  | MOVE CLOSER (barcode ~129 px, need 190)
+  f6278  focus  75.3  width 207  contrast  98  bright 112.7  hits 1  | SHARP + BIG ENOUGH, trying...
+  f6321  focus  95.8  width 212  contrast 103  bright 113.0  hits 1  | SHARP + BIG ENOUGH, trying...
+  f6365  focus  86.8  width 206  contrast 104  bright 112.8  hits 1  | SHARP + BIG ENOUGH, trying...
+coder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=5b31 k=0 g0=7a7 g1=ffffffff g2=000 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=5c04 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=1b843 k=3 g0=5e3 g1=ffffffff g2=e22 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=192ec k=6 g0=39b g1=ffffffff g2=2f4 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=7e02 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=8304 k=3 g0=000 g1=ffffffff g2=d56 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=26e5 k=3 g0=daa g1=ffffffff g2=9b2 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=d88b k=6 g0=ffffffff g1=5e9 g2=660 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=12655 k=3 g0=a49 g1=ffffffff g2=797 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=119a2 k=6 g0=ffffffff g1=000 g2=dd2 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=5a04 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=9380 k=0 g0=650 g1=ffffffff g2=217 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=b80a k=3 g0=6dc g1=ffffffff g2=7d2 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=48e9 k=0 g0=0f3 g1=ffffffff g2=d51 buf[0000]=
+WARNING: zbar\decoder\databar.c:1250: <unknown>: Assertion "seg->finder >= 0" failed.
+	i=24 f=-1(100) part=1
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=198c8 k=6 g0=ffffffff g1=ffffffff g2=df0 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=ca03 k=6 g0=ffffffff g1=e71 g2=585 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=16c91 k=3 g0=522 g1=b05 g2=ffffffff buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=10702 k=0 g0=634 g1=ffffffff g2=dd5 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=1 sig=106d1 k=6 g0=2f4 g1=ffffffff g2=4ee buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=1b952 k=0 g0=ffffffff g1=933 g2=064 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=5a04 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:73: <unknown>: Assertion "clst >= 0 && clst < 9" failed.
+	dir=0 sig=5a04 k=9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=13854 k=3 g0=fff g1=ffffffff g2=1f9 buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=16814 k=6 g0=ffffffff g1=000 g2=e6a buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=b681 k=3 g0=ffffffff g1=ffffffff g2=0af buf[0000]=
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=0 sig=b681 k=3 g0=ffffffff g1=ffffffff g2=0af buf[  f6408  focus  82.9  width 233  contrast  83  bright 110.8  hits 1  | IMPROVE CONTRAST (bar/space only 83 levels)
+  f6451  focus  83.3  width 241  contrast  85  bright 113.1  hits 1  | IMPROVE CONTRAST (bar/space only 85 levels)
+  f6495  focus  86.4  width 232  contrast  86  bright 129.6  hits 1  | IMPROVE CONTRAST (bar/space only 86 levels)
+  f6538  focus  89.1  width 229  contrast  86  bright 125.0  hits 1  | IMPROVE CONTRAST (bar/space only 86 levels)
+  f6582  focus  88.4  width 232  contrast  96  bright 128.9  hits 1  | SHARP + BIG ENOUGH, trying...
+  f6625  focus  87.3  width 234  contrast  97  bright 130.4  hits 1  | SHARP + BIG ENOUGH, trying...
+  f6668  focus  88.7  width 230  contrast  96  bright 131.9  hits 1  | SHARP + BIG ENOUGH, trying...
+  f6711  focus  88.7  width 231  contrast  98  bright 132.9  hits 1  | SHARP + BIG ENOUGH, trying...
+  f6754  focus  89.9  width 230  contrast  99  bright 132.9  hits 1  | SHARP + BIG ENOUGH, trying...
+  f6797  focus  88.3  width 234  contrast  99  bright 134.6  hits 1  | SHARP + BIG ENOUGH, trying...
+  f6840  focus  87.2  width 247  contrast 100  bright 134.5  hits 1  | SHARP + BIG ENOUGH, trying...
+  f6883  focus  88.3  width 239  contrast 100  bright 128.2  hits 1  | SHARP + BIG ENOUGH, trying...
+  f6926  focus  59.1  width 228  contrast 103  bright 123.2  hits 1  | KEEP FOCUSING (sharpness 98% of target)
+  f6969  focus  86.7  width 224  contrast 106  bright 127.1  hits 1  | SHARP + BIG ENOUGH, trying...
+  f7012  focus  66.8  width 199  contrast  80  bright 119.7  hits 1  | IMPROVE CONTRAST (bar/space only 80 levels)
+  f7055  focus  80.7  width 244  contrast  82  bright 122.8  hits 1  | IMPROVE CONTRAST (bar/space only 82 levels)
+  f7099  focus  75.0  width 292  contrast  89  bright 128.7  hits 1  | IMPROVE CONTRAST (bar/space only 89 levels)
+  f7143  focus  75.7  width 294  contrast  89  bright 131.0  hits 1  | IMPROVE CONTRAST (bar/space only 89 levels)
+  f7188  focus  72.1  width 306  contrast  88  bright 131.3  hits 1  | IMPROVE CONTRAST (bar/space only 88 levels)
+  f7232  focus  73.3  width 301  contrast  88  bright 144.8  hits 1  | IMPROVE CONTRAST (bar/space only 88 levels)
+  f7278  focus  69.7  width 312  contrast  87  bright 141.0  hits 1  | IMPROVE CONTRAST (bar/space only 87 levels)
+  f7327  focus  74.8  width 300  contrast  88  bright 126.3  hits 1  | IMPROVE CONTRAST (bar/space only 88 levels)
+  f7375  focus  71.1  width 306  contrast  86  bright 125.1  hits 1  | IMPROVE CONTRAST (bar/space only 86 levels)
+  f7424  focus  53.9  width  56  contrast 141  bright  34.2  hits 1  | KEEP FOCUSING (sharpness 90% of target)
+  f7488  focus  45.1  width  21  contrast  64  bright  26.2  hits 1  | KEEP FOCUSING (sharpness 75% of target)
+  f7534  focus  18.8  width 298  contrast 247  bright  57.8  hits 1  | KEEP FOCUSING (sharpness 31% of target)
+  f7577  focus  21.8  width 216  contrast 166  bright  62.3  hits 1  | KEEP FOCUSING (sharpness 36% of target)
+  f7620  focus  19.0  width 303  contrast 242  bright  61.9  hits 1  | KEEP FOCUSING (sharpness 32% of target)
+  f7663  focus  18.9  width 302  contrast 247  bright  62.4  hits 1  | KEEP FOCUSING (sharpness 31% of target)
+  f7706  focus  21.8  width 217  contrast 170  bright  62.5  hits 1  | KEEP FOCUSING (sharpness 36% of target)
+  f7749  focus  22.1  width 217  contrast 171  bright  62.8  hits 1  | KEEP FOCUSING (sharpness 37% of target)
+  f7792  focus  21.9  width 217  contrast 169  bright  61.6  hits 1  | KEEP FOCUSING (sharpness 36% of target)
+  f7833  focus  20.2  width 258  contrast  91  bright  62.2  hits 1  | KEEP FOCUSING (sharpness 34% of target)
+  f7867  focus  23.3  width 214  contrast 170  bright  54.1  hits 1  | KEEP FOCUSING (sharpness 39% of target)
+  f7900  focus  23.5  width 202  contrast 163  bright  50.2  hits 1  | KEEP FOCUSING (sharpness 39% of target)
+  f7932  focus  20.2  width 196  contrast 110  bright  51.7  hits 1  | KEEP FOCUSING (sharpness 34% of target)
+  f7964  focus  31.4  width  36  contrast  57  bright  49.3  hits 1  | KEEP FOCUSING (sharpness 52% of target)
+  f7996  focus  37.9  width  27  contrast  62  bright  43.4  hits 1  | KEEP FOCUSING (sharpness 63% of target)
+  f8030  focus  40.3  width  25  contrast  63  bright  39.4  hits 1  | KEEP FOCUSING (sharpness 67% of target)
+  f8065  focus 138.8  width  12  contrast 160  bright  40.2  hits 1  | MOVE CLOSER (barcode ~12 px, need 190)
+  f8102  focus  25.7  width 142  contrast  21  bright  39.7  hits 1  | KEEP FOCUSING (sharpness 43% of target)
+  f8139  focus 152.8  width  13  contrast 186  bright   4.6  hits 1  | MOVE CLOSER (barcode ~13 px, need 190)
+  f8172  focus 136.1  width  16  contrast 212  bright   6.8  hits 1  | MOVE CLOSER (barcode ~16 px, need 190)
+  f8208  focus   4.9  width 320  contrast   6  bright   1.4  hits 1  | KEEP FOCUSING (sharpness 8% of target)
+  f8243  focus  81.5  width   8  contrast  77  bright   6.9  hits 1  | MOVE CLOSER (barcode ~8 px, need 190)
+  f8284  focus 163.9  width  12  contrast 188  bright   4.3  hits 1  | MOVE CLOSER (barcode ~12 px, need 190)
+  f8326  focus 142.0  width  14  contrast 191  bright   5.6  hits 1  | MOVE CLOSER (barcode ~14 px, need 190)
+  f8366  focus   8.2  width  93  contrast   6  bright   1.6  hits 1  | KEEP FOCUSING (sharpness 14% of target)
+  f8399  focus   8.5  width  27  contrast   6  bright   1.7  hits 1  | KEEP FOCUSING (sharpness 14% of target)
+  f8435  focus  53.7  width  69  contrast 160  bright  72.0  hits 1  | KEEP FOCUSING (sharpness 89% of target)
+  f8474  focus 158.9  width  29  contrast 243  bright  62.6  hits 1  | MOVE CLOSER (barcode ~29 px, need 190)
+  f8517  focus 116.4  width  10  contrast 162  bright  73.2  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f8559  focus 114.5  width  10  contrast 165  bright  72.9  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f8601  focus 112.0  width  10  contrast 163  bright  72.6  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f8643  focus 114.9  width  10  contrast 169  bright  72.7  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f8685  focus 116.2  width  10  contrast 166  bright  72.4  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f8727  focus 117.9  width  10  contrast 167  bright  72.4  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f8769  focus 114.4  width  10  contrast 177  bright  72.8  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f8812  focus 114.2  width  10  contrast 170  bright  72.1  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f8854  focus 112.4  width  10  contrast 165  bright  72.4  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f8897  focus 114.2  width  10  contrast 166  bright  73.1  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f8939  focus 120.3  width  10  contrast 183  bright  73.2  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f8982  focus 122.9  width  10  contrast 166  bright  73.8  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9024  focus 125.4  width   9  contrast 163  bright  74.2  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f9066  focus 127.0  width   9  contrast 167  bright  74.3  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f9107  focus 117.0  width  10  contrast 166  bright  73.4  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9149  focus 115.4  width  10  contrast 166  bright  74.3  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9190  focus  55.9  width  70  contrast 222  bright  71.2  hits 1  | KEEP FOCUSING (sharpness 93% of target)
+  f9232  focus  88.7  width  45  contrast 231  bright  68.2  hits 1  | MOVE CLOSER (barcode ~45 px, need 190)
+  f9275  focus  80.9  width  57  contrast 229  bright  65.5  hits 1  | MOVE CLOSER (barcode ~57 px, need 190)
+  f9317  focus  61.3  width  86  contrast 234  bright  56.6  hits 1  | MOVE CLOSER (barcode ~86 px, need 190)
+  f9358  focus  74.7  width  53  contrast 243  bright  72.7  hits 1  | MOVE CLOSER (barcode ~53 px, need 190)
+  f9399  focus  72.2  width  49  contrast 242  bright  72.1  hits 1  | MOVE CLOSER (barcode ~49 px, need 190)
+  f9442  focus 115.5  width  10  contrast 169  bright  73.8  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9484  focus 115.4  width  10  contrast 166  bright  74.4  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9525  focus 117.4  width  10  contrast 165  bright  74.4  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9566  focus 114.2  width  10  contrast 164  bright  74.2  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9609  focus 116.7  width  10  contrast 170  bright  73.9  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9651  focus 116.5  width  10  contrast 165  bright  73.9  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9693  focus 114.8  width  10  contrast 165  bright  73.9  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9735  focus 115.7  width  10  contrast 168  bright  74.6  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9776  focus 115.1  width  10  contrast 167  bright  74.4  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9819  focus 122.6  width  10  contrast 164  bright  75.0  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9861  focus 114.8  width  10  contrast 167  bright  74.4  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9903  focus 116.8  width  10  contrast 166  bright  74.1  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9946  focus 114.7  width  10  contrast 172  bright  73.8  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f9988  focus 114.5  width  10  contrast 166  bright  74.7  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f10029  focus 124.4  width  10  contrast 163  bright  74.5  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f10071  focus 133.2  width   9  contrast 172  bright  74.7  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f10113  focus 120.5  width  10  contrast 166  bright  74.0  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f10155  focus 119.2  width  10  contrast 167  bright  74.2  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f10197  focus 121.1  width  10  contrast 164  bright  74.4  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f10239  focus 116.3  width  10  contrast 170  bright  74.3  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f10281  focus 206.2  width   9  contrast 184  bright  73.7  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f10323  focus  90.3  width  23  contrast 207  bright  52.2  hits 1  | MOVE CLOSER (barcode ~23 px, need 190)
+  f10364  focus 132.9  width  29  contrast 221  bright  50.6  hits 1  | MOVE CLOSER (barcode ~29 px, need 190)
+  f10402  focus 162.1  width  12  contrast 250  bright  49.8  hits 1  | MOVE CLOSER (barcode ~12 px, need 190)
+  f10443  focus 164.6  width  12  contrast 248  bright  49.6  hits 1  | MOVE CLOSER (barcode ~12 px, need 190)
+  f10484  focus  42.0  width  90  contrast 241  bright  61.6  hits 1  | KEEP FOCUSING (sharpness 70% of target)
+  f10523  focus  86.4  width  28  contrast 218  bright  63.0  hits 1  | MOVE CLOSER (barcode ~28 px, need 190)
+  f10564  focus  77.0  width  44  contrast 241  bright  61.3  hits 1  | MOVE CLOSER (barcode ~44 px, need 190)
+  f10605  focus  51.3  width  75  contrast 250  bright  63.6  hits 1  | KEEP FOCUSING (sharpness 86% of target)
+  f10646  focus 263.4  width  16  contrast 255  bright  46.7  hits 1  | MOVE CLOSER (barcode ~16 px, need 190)
+  f10678  focus  90.3  width  40  contrast 248  bright  48.9  hits 1  | MOVE CLOSER (barcode ~40 px, need 190)
+  f10721  focus 149.6  width  28  contrast 242  bright  67.6  hits 1  | MOVE CLOSER (barcode ~28 px, need 190)
+  f10764  focus 185.8  width  22  contrast 237  bright  66.3  hits 1  | MOVE CLOSER (barcode ~22 px, need 190)
+  f10806  focus 183.0  width  23  contrast 245  bright  67.0  hits 1  | MOVE CLOSER (barcode ~23 px, need 190)
+  f10849  focus 160.8  width  24  contrast 248  bright  67.4  hits 1  | MOVE CLOSER (barcode ~24 px, need 190)
+  f10892  focus  82.0  width  72  contrast 253  bright  64.2  hits 1  | MOVE CLOSER (barcode ~72 px, need 190)
+  f10934  focus  96.5  width  71  contrast 253  bright  51.9  hits 1  | MOVE CLOSER (barcode ~71 px, need 190)
+  f10975  focus 246.8  width  12  contrast 248  bright  57.7  hits 1  | MOVE CLOSER (barcode ~12 px, need 190)
+  f11016  focus 161.2  width  30  contrast 248  bright  61.3  hits 1  | MOVE CLOSER (barcode ~30 px, need 190)
+  f11058  focus 134.5  width   9  contrast 173  bright  73.6  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f11100  focus 117.8  width  10  contrast 165  bright  74.6  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f11142  focus 134.9  width   9  contrast 173  bright  73.9  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f11184  focus 134.7  width   9  contrast 163  bright  73.9  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f11226  focus 130.9  width   9  contrast 163  bright  73.8  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f11267  focus 135.4  width   9  contrast 177  bright  74.0  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f11310  focus 133.3  width   9  contrast 172  bright  74.1  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f11352  focus 118.0  width  10  contrast 167  bright  73.5  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f11393  focus 134.9  width   9  contrast 169  bright  73.8  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f11434  focus 117.1  width  10  contrast 164  bright  74.1  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f11476  focus 116.7  width  10  contrast 167  bright  73.5  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f11518  focus 115.5  width  10  contrast 166  bright  73.8  hits 1  | MOVE CLOSER (barcode ~10 px, need 190)
+  f11560  focus 134.3  width   9  contrast 169  bright  74.1  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)
+  f11602  focus 132.7  width   9  contrast 177  bright  74.3  hits 1  | MOVE CLOSER (barcode ~9 px, need 190)

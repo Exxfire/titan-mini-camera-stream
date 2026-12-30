@@ -7,6 +7,8 @@
 **当前代码版本 = QVGA 320×240 以太网 UDP 版（可用工作点）**
 实测 **25~27 fps / 约 3.9 MB / s，`incomplete=0`**，相比 USB CDC 的 1.6 fps 提升约 **16 倍**。板子 DHCP 地址 `192.168.31.98`，PC `192.168.31.103`，网关 `192.168.31.1`。
 
+> **最新进展（2026-12-30 晚）**：画质根因已定位为「自动对焦从未触发」，竖条纹确认为采集侧列固定模式偏置；三轮条码实测后，尺寸与亮度已达标，剩余瓶颈是对焦锐度（差约 15~20%）。详见 [`docs/05-image-quality-and-barcode.md`](docs/05-image-quality-and-barcode.md) 的**待解决问题清单**，后续工作从该清单的 P0 开始。
+
 ---
 
 ## 1. 硬件与环境
@@ -116,6 +118,15 @@ python host/diag_udp.py
 
 USB CDC 回退链路：`python host/pc_viewer.py --port COM3`（RGB565 小端，**不要**加 `--swap`）。
 
+### 3.5 画质 / 条码诊断工具
+
+```bash
+python host/detect_barcode_live.py --ip 192.168.31.98 --frames 60 --out frames_barcode
+python host/barcode_tune_helper.py --ip 192.168.31.98
+```
+
+前者批量抓 60 帧并跑 14 种预处理的 pyzbar / QR 解码；后者是实时调参窗口，显示目标框、focus 分数（标定阈值 60）、条码宽度/对比/亮度与实时解码结果，`q`/`ESC` 退出、`s` 存帧、命中自动存 `HIT_*.png`。**两者与 `pc_udp_viewer.py` 共用 UDP 50000，不能同时运行。** 标定依据与实测数据见 [`docs/05-image-quality-and-barcode.md`](docs/05-image-quality-and-barcode.md)。
+
 ---
 
 ## 4. 协议
@@ -141,15 +152,16 @@ titan-mini-camera-stream/
 │   ├── 01-setup-and-flash.md     环境、配置改动、编译、烧录时序与坑
 │   ├── 02-protocol.md            USB CDC 与 UDP 帧协议
 │   ├── 03-benchmarks.md          实测数据与瓶颈定位
-│   └── 04-known-issues-and-roadmap.md  已知问题、后续路线、版本记录
+│   ├── 04-known-issues-and-roadmap.md  已知问题、后续路线、版本记录
+│   └── 05-image-quality-and-barcode.md 画质诊断、条码实测、待解决问题清单（后续工作起点）
 ├── firmware/
 │   ├── README.md                 源码放置映射
 │   ├── src/                      板子侧应用源码（当前 QVGA 版本）
 │   ├── sdk-patches/              对 SDK 的补丁与配置参考
 │   └── prebuilt/                 当前 QVGA 固件 hex（可直接烧）
-├── host/                         PC 端 Python 工具
+├── host/                         PC 端 Python 工具（含 detect_barcode_live / barcode_tune_helper）
 ├── tools/                        烧录 / 调试脚本
-├── samples/                      三种分辨率各一张实测抓帧
+├── samples/                      代表性抓帧（含列校正、条码亮场、调参命中帧）
 └── archive/
     ├── variants/                 历史分辨率版本源码
     ├── sdk-originals/            SDK 原始文件备份（补丁上下文）
@@ -160,10 +172,19 @@ titan-mini-camera-stream/
 
 ## 6. 已知问题与后续方向
 
-- **画质**：画面偏暗、有竖条纹（部分场景上下颠倒），三种分辨率下完全一致 → 属于 **OV5640 曝光/寄存器表 + VIN/CEU 采集侧**问题，与传输链路无关。
+**已定位（未修）**
+
+- **画质主因**：当前 `firmware/src/hal_entry.c` 是极简版，官方通过 USR 键触发 `OV5640_auto_focus()` 的逻辑被删，`camera_init()` 只加载 AF 固件，**镜头从未对焦** → 画面发虚、条码识别失败。这是 P0 待修项。
+- **竖条纹**：时间稳定的列固定模式偏置（8 帧列残差互相关 0.699），来自 OV5640 列读出 / MIPI 2-lane 交织 / VIN YCbCr→RGB565 转换；PC 端列偏置标定可降 68%，但不解决根因。与传输链路、PC 解码（`<u2` 小端 RGB565，与官方 LCD 路径一致）无关。
+- **其他配置**：`0x3406` 手动 AWB 增益与 `0x5001` 自动 AWB 冲突、`0x3820` 开 vflip 导致上下颠倒、`0x5302=0x5f` 强降噪、AEC 增益上限 8x、软件隔点抽样混叠。
+- **条码识别现状**：二轮实测尺寸/亮度达标（186 px ≈1.9 px/module、mean 110.1），唯一瓶颈是 focus 54.65 vs 阈值 66；约 11000 帧调参窗口出现 1 次空 payload 的 `CODE128` 命中，尚非稳定识别。
+
+**未解决 / 路线**
+
 - **分辨率天花板**：存在位于 110~172 分片之间的"慢路径"硬阈值，超过后每片耗时从 0.35 ms 退化到约 3.5 ms。根因线索：`hal_data.c` 中每组 TX 队列仅 3 个描述符、12 个 1536 B ether buffer，叠加 `LWIP_NO_TX_THREAD` 同步发送与 `sendto` 失败后的 1 ms 重试。
 - **要提分辨率必须先修发送端**（增大 TX 描述符/ether buffer、启用异步 TX 线程、去掉 1 ms 重试、`RT_LWIP_PBUF_NUM` 256→512），而不是选中间分辨率。中间档 400×300 已实测证伪。
-- 详见 [`docs/04-known-issues-and-roadmap.md`](docs/04-known-issues-and-roadmap.md)。
+- **下一步优先级**：P0 触发 AF + 补光/取景 → P1 ISP 彩条二分验证 + AWB/亮度/列校正 → P2 抽样与发送端改造。完整验收判据见 [`docs/05-image-quality-and-barcode.md`](docs/05-image-quality-and-barcode.md) 第 5 节。
+- 路线与版本时间线见 [`docs/04-known-issues-and-roadmap.md`](docs/04-known-issues-and-roadmap.md)。
 
 ---
 

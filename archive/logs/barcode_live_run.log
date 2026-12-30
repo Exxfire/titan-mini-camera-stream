@@ -1,0 +1,25 @@
+capturing 60 frames from 192.168.31.98 ...
+  captured 20/60 frames ...
+  captured 40/60 frames ...
+  captured 60/60 frames ...
+captured 60 frames, board=192.168.31.98
+frame 320x240, mean=31.3, min=0, max=255, p1/p99=[  0. 173.]
+column-bias template std=2.03
+
+=== decode hits per variant (of 60 frames) ===
+  raw                            0
+  vflip                          0
+  gray                           0
+  stretch                        0
+  vflip+stretch                  0
+  clahe                          0
+  colcorrect                     0
+  colcorrect+stretch             0
+  up2                            0
+  stretch+up2                    0
+  colcorrect+stretch+up2         0
+  sharp                          0
+  otsu                           0
+
+TOTAL hits=0, variants with any hit=0
+raw captures + annotated detections saved in frames_barcode/

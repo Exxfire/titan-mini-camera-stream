@@ -1,0 +1,27 @@
+capturing 60 frames from 192.168.31.98 ...
+  captured 20/60 frames ...
+  captured 40/60 frames ...
+  captured 60/60 frames ...
+captured 60 frames, board=192.168.31.98
+frame 320x240, mean=110.1, min=0, max=255, p1/p99=[  0.   253.01]
+column-bias template std=5.02
+
+=== decode hits per variant (of 60 frames) ===
+  raw                            0
+  vflip                          0
+  gray                           0
+  stretch                        0
+  vflip+stretch                  0
+  clahe                          0
+  colcorrect                     0
+  colcorrect+stretch             0
+  up2                            0
+  stretch+up2                    0
+  colcorrect+stretch+up2         0
+  sharp                          0
+  otsu                           0
+
+TOTAL hits=0, variants with any hit=0
+raw captures + annotated detections saved in frames_barcode2/
+WARNING: .\zbar\decoder\pdf417.c:89: <unknown>: Assertion "g[0] >= 0 && g[1] >= 0 && g[2] >= 0" failed.
+	dir=1 sig=9a18 k=6 g0=9bf g1=ffffffff g2=a55 buf[0000]=
