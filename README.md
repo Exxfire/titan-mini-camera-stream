@@ -2,6 +2,8 @@
 
 把 OV5640（MIPI-CSI 排线）接到 RT-Thread Titan Mini 开发板，从 VIN/CEU 拿到 RGB565 帧，通过板载千兆以太网用 UDP 推到局域网 PC 实时显示；同时保留 USB CDC 直传链路作为回退。
 
+**仓库地址**：https://github.com/Exxfire/titan-mini-camera-stream （默认分支 `main`）
+
 **当前代码版本 = QVGA 320×240 以太网 UDP 版（可用工作点）**
 实测 **25~27 fps / 约 3.9 MB / s，`incomplete=0`**，相比 USB CDC 的 1.6 fps 提升约 **16 倍**。板子 DHCP 地址 `192.168.31.98`，PC `192.168.31.103`，网关 `192.168.31.1`。
 
@@ -46,19 +48,23 @@ QVGA 每帧 110 个 1412 B 分片（< 1500 MTU）；实时窗口连续 360 帧�
 本仓库**不包含** SDK 本体（第三方 BSP，体积大且有自己的许可）。在 SDK 根目录 `$SDK` 下操作：
 
 ```bash
+# 0) 克隆本仓库（若尚未克隆），REPO 指向本地仓库根目录
+git clone https://github.com/Exxfire/titan-mini-camera-stream.git
+REPO="$PWD/titan-mini-camera-stream"
+
 # 1) 应用 SDK 补丁（路径均相对 SDK 根目录）
 cd "$SDK"
-patch -p1 < <repo>/firmware/sdk-patches/01-usb_pcdc.patch
-patch -p1 < <repo>/firmware/sdk-patches/02-hal_data_usbhs.patch
-patch -p1 < <repo>/firmware/sdk-patches/03-configuration_xml.patch
+patch -p1 < "$REPO/firmware/sdk-patches/01-usb_pcdc.patch"
+patch -p1 < "$REPO/firmware/sdk-patches/02-hal_data_usbhs.patch"
+patch -p1 < "$REPO/firmware/sdk-patches/03-configuration_xml.patch"
 
 # 2) 复制应用源码到工程的 src/
-cp <repo>/firmware/src/* "$SDK/project/Titan_Mini_display_camera_mipi_csi/src/"
+cp "$REPO"/firmware/src/* "$SDK/project/Titan_Mini_display_camera_mipi_csi/src/"
 
 # 3) 用参考配置覆盖工程配置（已启用 ETH / lwIP / SAL / POSIX / USB PCDC）
 PRJ="$SDK/project/Titan_Mini_display_camera_mipi_csi"
-cp <repo>/firmware/sdk-patches/current-dot-config "$PRJ/.config"
-cp <repo>/firmware/sdk-patches/current-rtconfig.h "$PRJ/rtconfig.h"
+cp "$REPO/firmware/sdk-patches/current-dot-config" "$PRJ/.config"
+cp "$REPO/firmware/sdk-patches/current-rtconfig.h" "$PRJ/rtconfig.h"
 ```
 
 配置改动的准确清单见 [`firmware/sdk-patches/README.md`](firmware/sdk-patches/README.md)。
