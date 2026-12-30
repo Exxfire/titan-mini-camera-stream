@@ -1,0 +1,4 @@
+listening UDP :50000, board=discovering...
+discovered board 192.168.31.98, subscribed
+
+done: 8 frames, 0 gaps, 0 incomplete, board=192.168.31.98

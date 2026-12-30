@@ -1,0 +1,53 @@
+--- a/libraries/Common/ports/usb_pcdc/usb_pcdc.c
++++ b/libraries/Common/ports/usb_pcdc/usb_pcdc.c
+@@ -4,6 +4,10 @@
+ #include "common_init.h"
+ #include <rtthread.h>
+ 
++/* camera -> USB CDC streaming hooks (implemented in the application src) */
++extern void cam_usb_pump(void);
++extern void cam_usb_write_complete(void);
++extern void cam_usb_set_connected(int on);
+ 
+ /* Global variables */
+ extern uint8_t g_apl_device[];
+@@ -104,6 +108,8 @@
+         {
+             case USB_STATUS_CONFIGURED:
+             {
++                cam_usb_set_connected(1);
++                b_usb_attach = true;
+                 err = R_USB_Read (&g_basic0_ctrl, g_buf, READ_BUF_SIZE, USB_CLASS_PCDC);
+                 /* Handle error */
+                 if (FSP_SUCCESS != err)
+@@ -162,6 +168,12 @@
+                 break;
+             }
+ 
++            case USB_STATUS_WRITE_COMPLETE:
++            {
++                cam_usb_write_complete();
++                break;
++            }
++
+             case USB_STATUS_REQUEST : /* Receive Class Request */
+             {
+                 /* Check for the specific CDC class request IDs */
+@@ -205,6 +217,7 @@
+             case USB_STATUS_SUSPEND:
+             {
+                 b_usb_attach = false;
++                cam_usb_set_connected(0);
+                 memset (g_buf, 0, sizeof(g_buf));
+                 break;
+             }
+@@ -218,6 +231,9 @@
+                 break;
+             }
+         }
++
++        /* Drive the camera frame TX state machine (never blocks). */
++        cam_usb_pump();
+     }
+ }
+ 

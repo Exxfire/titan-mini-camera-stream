@@ -1,0 +1,9 @@
+waiting for board (max 300s) ...
+FOUND board 192.168.31.98 after 263.5s, announce 14B
+subscribed -> 192.168.31.98:50000, sniffing 20s ...
+
+total 8845058 B / 20.00s = 431.8 KB/s
+complete frames 14 -> 0.70 fps
+seq: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] ...
+incomplete=0 pending=1
+VERDICT: STREAM OK, speedup vs USB CDC 1.6fps = 0.4x

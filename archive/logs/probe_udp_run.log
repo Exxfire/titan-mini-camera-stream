@@ -1,0 +1,9 @@
+waiting for board (max 300s) ...
+FOUND board 192.168.31.98 after 16.3s, announce 14B
+subscribed -> 192.168.31.98:50000, sniffing 12s ...
+
+total 168 B / 12.01s = 0.0 KB/s
+complete frames 0 -> 0.00 fps
+seq: []
+incomplete=0 pending=0
+VERDICT: NO FRAMES, speedup vs USB CDC 1.6fps = 0.0x

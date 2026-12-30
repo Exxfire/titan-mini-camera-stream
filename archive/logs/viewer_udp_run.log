@@ -1,0 +1,4 @@
+listening UDP :50000, board=discovering...
+discovered board 192.168.31.98, subscribed
+320x240   25.6 fps  frames=30 rx=3994.4 KB/s  incomplete=0 gaps=1320x240   26.0 fps  frames=60 rx=3937.6 KB/s  incomplete=0 gaps=1320x240   26.1 fps  frames=90 rx=3942.9 KB/s  incomplete=0 gaps=1320x240   25.6 fps  frames=120 rx=3876.7 KB/s  incomplete=0 gaps=1320x240   26.8 fps  frames=150 rx=4055.4 KB/s  incomplete=0 gaps=1320x240   26.8 fps  frames=180 rx=4166.3 KB/s  incomplete=0 gaps=2320x240   26.1 fps  frames=210 rx=4027.0 KB/s  incomplete=0 gaps=3320x240   24.3 fps  frames=240 rx=3881.9 KB/s  incomplete=0 gaps=5320x240   25.7 fps  frames=270 rx=4005.9 KB/s  incomplete=0 gaps=6320x240   25.4 fps  frames=300 rx=3903.3 KB/s  incomplete=0 gaps=7
+done: 309 frames, 8 gaps, 0 incomplete, board=192.168.31.98

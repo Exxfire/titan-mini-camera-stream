@@ -1,0 +1,14 @@
+port=COM3  each mode 8s
+
+poll (viewer style)          buffer=default     1953985 B / 8.01s =   238.3 KB/s  frames=  0  ~0.00 fps
+poll + rx=256KB              buffer=applied     1947857 B / 8.00s =   237.7 KB/s  frames=  0  ~0.00 fps
+blocking read(64K)           buffer=default     1960144 B / 8.04s =   238.2 KB/s  frames= 13  ~1.62 fps
+blocking read + rx=256KB     buffer=applied     1963216 B / 8.05s =   238.3 KB/s  frames= 13  ~1.62 fps
+
+=== best / worst ===
+best poll (viewer style): 238.3 KB/s, worst poll + rx=256KB: 237.7 KB/s, ratio 1.00x
+
+=== read() arrival profile (first mode) ===
+read calls=967  avg=2021 B  min=1  max=4095
+most common sizes: [(1, 484), (4095, 471), (2063, 12)]
+gap ms: p10=0.1 p50=9.3 p90=16.0 max=45.0
